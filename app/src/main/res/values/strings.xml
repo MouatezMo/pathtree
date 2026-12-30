@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PathTree</string>
+    <string name="app_logo_text">PT</string>
+
+    <!-- Path Selection Screen -->
+    <string name="label_target_directory">TARGET DIRECTORY</string>
+    <string name="hint_path_input">Select or type path…</string>
+    <string name="label_filters">FILTERS &amp; RULES</string>
+    <string name="label_hidden_files">Include Hidden Files</string>
+    <string name="label_hidden_files_desc">Show dotfiles &amp; system dirs</string>
+    <string name="label_exclude_patterns">Exclude Patterns</string>
+    <string name="btn_manage">Manage</string>
+    <string name="btn_generate">Generate Tree</string>
+
+    <!-- Tree Display Screen -->
+    <string name="label_output">Output Artifact</string>
+    <string name="btn_copy">Copy to Clipboard</string>
+    <string name="label_pruned">(pruned)</string>
+
+    <!-- Progress Dialog -->
+    <string name="progress_title">Scanning directory</string>
+
+    <!-- Toast -->
+    <string name="toast_copied">Copied to clipboard</string>
+
+    <!-- Permissions -->
+    <string name="permission_needed">Storage permission is required</string>
+
+    <!-- Default Exclude Chips -->
+    <string name="chip_git">.git</string>
+    <string name="chip_node_modules">node_modules</string>
+    <string name="chip_build">build</string>
+    
+    <string name="hint_prune">Don\'t want a specific path? Long-press it to exclude.</string>
+    <string name="stats_format" formatted="false">%d folders · %d files · %s</string>
+    <string name="label_select_folder">Select Folder</string>
+    <string name="label_no_subfolders">No subfolders</string>
+    <string name="label_select_this">Select This Folder</string>
+    <string name="label_add_pattern">Add Exclude Pattern</string>
+    <string name="label_add_pattern_desc">Enter a folder name or file extension</string>
+    <string name="hint_pattern">e.g. .log, cache, dist</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_add">Add</string>
+    <string name="perm_title">Storage Access Required</string>
+    <string name="perm_desc">PathTree needs access to your files to scan and generate directory trees. No files will be modified.</string>
+    <string name="perm_allow">Allow</string>
+    <string name="perm_later">Not Now</string>
+    
+    <string name="menu_check_update">Check for Updates</string>
+    <string name="menu_check_update_desc">Ensure you have the latest features</string>
+    <string name="menu_about">About PathTree</string>
+    <string name="menu_about_desc">Version info, developer, and links</string>
+    <string name="menu_feedback">Send Feedback</string>
+    <string name="menu_feedback_desc">Report bugs or suggest features</string>
+
+    <string name="update_title">Update Available</string>
+    <string name="update_message">A new version of PathTree has been released. Get the latest features, performance improvements, and bug fixes.</string>
+    <string name="update_download">Direct Download</string>
+    <string name="update_later">Remind Me Later</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_latest">You\'re on the latest version!</string>
+
+    <string name="about_description">Generate, filter, and export clean monospaced directory trees instantly. Optimized for context sharing with AI assistants.</string>
+    <string name="about_version_prefix">v</string>
+    <string name="about_website">Website</string>
+</resources>

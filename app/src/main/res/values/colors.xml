@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Background -->
+    <color name="background">#FF09090B</color>
+    <color name="backgroundCard">#FF0C0C0E</color>
+    <color name="backgroundElevated">#FF222225</color>
+
+    <!-- Surfaces -->
+    <color name="surfaceBorder">#FF27272A</color>
+    <color name="surfaceBorderLight">#FF3F3F46</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#FFF4F4F5</color>
+    <color name="textSecondary">#FFA1A1AA</color>
+    <color name="textTertiary">#FF71717A</color>
+    <color name="textMuted">#FF52525B</color>
+
+    <!-- Primary Action (الزر الأبيض) -->
+    <color name="buttonPrimaryBg">#FFF4F4F5</color>
+    <color name="buttonPrimaryText">#FF09090B</color>
+
+    <!-- Secondary Action (زر النسخ) -->
+    <color name="buttonSecondaryBg">#FF27272A</color>
+    <color name="buttonSecondaryBorder">#FF3F3F46</color>
+
+    <!-- Toggle -->
+    <color name="toggleOff">#FF27272A</color>
+    <color name="toggleOn">#FFF4F4F5</color>
+    <color name="toggleThumbOff">#FF71717A</color>
+    <color name="toggleThumbOn">#FF09090B</color>
+
+    <!-- Chips -->
+    <color name="chipBg">#FF09090B</color>
+    <color name="chipBorder">#FF27272A</color>
+    <color name="chipText">#FFD4D4D8</color>
+    <color name="chipBgNew">#FF09090B</color>
+
+    <!-- Input Fields -->
+    <color name="inputBg">#FF101013</color>
+    <color name="inputBorder">#FF27272A</color>
+    <color name="inputBorderFocused">#FF3F3F46</color>
+    <color name="inputText">#FFE4E4E7</color>
+    <color name="inputHint">#FF52525B</color>
+    <color name="inputIcon">#FF71717A</color>
+
+    <!-- Progress -->
+    <color name="progressTrack">#FF18181B</color>
+    <color name="progressFill">#FFD4D4D8</color>
+
+    <!-- Toast -->
+    <color name="toastBg">#FF27272A</color>
+    <color name="toastBorder">#FF3F3F46</color>
+    <color name="toastText">#FFE4E4E7</color>
+    <color name="toastIcon">#FF71717A</color>
+
+    <!-- Tree -->
+    <color name="treeBg">#FF0C0C0E</color>
+    <color name="treeBorder">#FF27272A</color>
+    <color name="treeConnector">#FF71717A</color>
+    <color name="treeItemText">#FFF4F4F5</color>
+    <color name="treePrunedText">#FF52525B</color>
+
+    <!-- Status Bar & Navigation Bar -->
+    <color name="colorPrimary">#FF09090B</color>
+    <color name="colorPrimaryDark">#FF09090B</color>
+    <color name="colorAccent">#FFF4F4F5</color>
+
+    <!-- Overlay -->
+    <color name="dialogOverlay">#9909090B</color>
+
+    <!-- Gradient simulation for bottom bar -->
+    <color name="gradientEnd">#FF09090B</color>
+    <color name="gradientStart">#0009090B</color>
+    
+    <color name="accentGreen">#FF34D399</color>
+    <color name="accentGreenDim">#3334D399</color>
+    <color name="accentBlue">#FF60A5FA</color>
+    <color name="bottomSheetBg">#FF0C0C0E</color>
+</resources>
